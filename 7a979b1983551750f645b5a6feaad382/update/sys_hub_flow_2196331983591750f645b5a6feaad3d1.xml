@@ -1,0 +1,1162 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1118000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>breakglass_request_approval_flow</internal_name>
+        <label_cache>[{"name":"trigger.current","label":"Trigger - Record Created or Updated➛Break-Glass Request Record","reference":"x_1904325_zero_t_0_break_glass_request","reference_display":"Break-Glass Request","type":"reference","base_type":"reference","usedInstances":{"1bc8c80d-98c1-40d2-9772-214ed4b46a18":["record"],"4edab4d5-7bb9-46e2-868b-23a698c210cf":["break_glass_request"],"e47969a8-5f3a-4349-9ca7-ddf0928a00a6":["record"]},"attributes":{}},{"name":"{{static.fa6dd223ff02110053ccffffffffff06}}","label":"Approver User","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"1bc8c80d-98c1-40d2-9772-214ed4b46a18":["approval_conditions"]}},{"name":"1bc8c80d-98c1-40d2-9772-214ed4b46a18.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"8f617fdf-a710-4384-8f1a-370c5d44e3ce":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.6816f79cc0a8016401c5a33be04be441}}","label":"System Administrator","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"1bc8c80d-98c1-40d2-9772-214ed4b46a18":["approval_conditions"]}}]</label_cache>
+        <master_snapshot>7adaf3d183991750f645b5a6feaad386</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Break-Glass Request Approval Flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>1bda37d183991750f645b5a6feaad32e</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 03:51:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2196331983591750f645b5a6feaad3d1</sys_id>
+        <sys_mod_count>19</sys_mod_count>
+        <sys_name>Break-Glass Request Approval Flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Zero-Trust Break-Glass Access Vault" source="x_1904325_zero_t_0">7a979b1983551750f645b5a6feaad382</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name>sys_hub_flow_2196331983591750f645b5a6feaad3d1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:22</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>67da37d183991750f645b5a6feaad3a3</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=2196331983591750f645b5a6feaad3d1"/>
+    <sys_variable_value action="delete_multiple" query="document_key=2196331983591750f645b5a6feaad3d1"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1904325_zero_t_0_break_glass_request">status=pending_approval<item display_value="Pending Approval" endquery="false" field="status" goto="false" newquery="false" operator="=" or="false" value="pending_approval"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1bda37d183991750f645b5a6feaad32e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:22</sys_updated_on>
+        <table>x_1904325_zero_t_0_break_glass_request</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>2196331983591750f645b5a6feaad3d1</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:22</sys_created_on>
+        <sys_id>53da37d183991750f645b5a6feaad330</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:22</sys_updated_on>
+        <trigger display_value="">1bda37d183991750f645b5a6feaad32e</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=2196331983591750f645b5a6feaad3d1^sys_idNOT IN53da37d183991750f645b5a6feaad330"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=2196331983591750f645b5a6feaad3d1"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=2196331983591750f645b5a6feaad3d1^sys_idNOT IN2196331983591750f645b5a6feaad3d2"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>2196331983591750f645b5a6feaad3d1</id>
+        <name>Break-Glass Request Approval Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 03:51:41</sys_created_on>
+        <sys_id>2196331983591750f645b5a6feaad3d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 03:51:41</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=2196331983591750f645b5a6feaad3d2"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=2196331983591750f645b5a6feaad3d1^sys_idNOT IN1796379983591750f645b5a6feaad317,8396f39983591750f645b5a6feaad394,9796f39983591750f645b5a6feaad3f2"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Break-Glass Request Approval Flow">2196331983591750f645b5a6feaad3d1</model>
+        <model_id>2196331983591750f645b5a6feaad3d1</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2196331983591750f645b5a6feaad3d1</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 03:51:48</sys_created_on>
+        <sys_id>1796379983591750f645b5a6feaad317</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 03:51:48</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1796379983591750f645b5a6feaad317"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Break-Glass Request Approval Flow">2196331983591750f645b5a6feaad3d1</model>
+        <model_id>2196331983591750f645b5a6feaad3d1</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2196331983591750f645b5a6feaad3d1</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 03:51:47</sys_created_on>
+        <sys_id>8396f39983591750f645b5a6feaad394</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8396f39983591750f645b5a6feaad394"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Break-Glass Request Approval Flow">2196331983591750f645b5a6feaad3d1</model>
+        <model_id>2196331983591750f645b5a6feaad3d1</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_2196331983591750f645b5a6feaad3d1</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 03:51:48</sys_created_on>
+        <sys_id>9796f39983591750f645b5a6feaad3f2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9796f39983591750f645b5a6feaad3f2"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=2196331983591750f645b5a6feaad3d1"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2196331983591750f645b5a6feaad3d1"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=2196331983591750f645b5a6feaad3d1^sys_idNOT INcb96bf5983591750f645b5a6feaad3ec"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">2196331983591750f645b5a6feaad3d1</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 03:51:47</sys_created_on>
+        <sys_id>cb96bf5983591750f645b5a6feaad3ec</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:19</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=2196331983591750f645b5a6feaad3d1^sys_idNOT IN7d79371183991750f645b5a6feaad365,b5f633d983591750f645b5a6feaad3cd"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">2196331983591750f645b5a6feaad3d1</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>4ad97c55-0ffd-4443-9e08-7debe3717ba2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:04:15</sys_created_on>
+        <sys_id>7d79371183991750f645b5a6feaad365</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:14:08</sys_updated_on>
+        <ui_id>e47969a8-5f3a-4349-9ca7-ddf0928a00a6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy27iMBT9FeQ1gxICqLCbKWI0UqeV6KibtrKc+AJWnUf9oFDEv8914gQEqEMXXaDJivuyzzm5hzxuiOBkRHrAg3AYDpIojKJuEHSvemE8iOKwyyMGEJI2yVgK2KkgyRXHeMmkdYnNxigxn4PqJFYpyMx2i1UudCHZ+sE3YSZZCMmxTkaPz21SMIXnGVBktDkonQtIshgktk5rRIcIzbpwMc8TmyIuKurkjZ8c+0rr1xgrOOTghEGbwMpAxgGBzJjU0CYpyzgzuVqTkVEWEwoYv8vkuulYiMxURBcgi+pXylZavCOGXuAmZoAcEy9HE1IvVZWejZlh93hHYqxqlMtFArpSh8OMWWmu93NVw11hRJ5VI4bFsp7OpU2z20ob0hyw92asRhBQOMaOQ0Vwdr/I36Y1yInISnE8WZknTDYRM7gBsTUOzoaAhFLtlBWFyOa0UPlSlMMIJe3MJQadmczf8E4t5lmHJQ53B/VlnQnmx2X6gSnhSPzGY3B42yZ6ra8l03pHBTWkr9YhqYh5CrRUoZSAljvhhhMlCvMdr1qCB75t++WP+x/tWjLcrdbemTsDrGg4DHpRt0/fQeXU0IDGuB4vdO7QUgWvFrQ59sQP1/Ttp2tqTZumz9nkDOi1Tf6UK3GainfKUe5mf7Z1WxW8T/pf4JOrS/KJJ3TxRvmXPYLuh3/FeztVOkLvWUMbZqx+skEQ4eIu8xfgxz443fQ5H5yBsfbBRIDk+gTo2gSQIjoDtCJxYARfbD34YvPR+AI3hIOgfC7IE//Nt+P5L/1QJoo6CQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7d79371183991750f645b5a6feaad365"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">2196331983591750f645b5a6feaad3d1</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 03:53:20</sys_created_on>
+        <sys_id>b5f633d983591750f645b5a6feaad3cd</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:14:08</sys_updated_on>
+        <ui_id>1bc8c80d-98c1-40d2-9772-214ed4b46a18</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXXPaOBT9Kxk9AyvjjxjesmWy053ddiZJ+xIyHlmWQbvCdiU5DWX4772yZEyhpWQXHjLpC4Ou7pXPPZwjWdyvEM/QGF3G+ZCNRkOcehj7GMchxbHPUv8yuvQJxaiHCrJgkCkZLWUG40ciahNYrbTksxmTA1pLyQq9XsNsxlUlyPKjS4IInXORwTwa3z/0UEUkrKeZROPVztSxgARJmYDUmxbRLkK9rMw4K2m9AFwJb4N/ucqJm7l4O4EZKDJwcA+xJ82KjAGOnAjFemhBiozoUi7RWMsaApKR7H0hlpuMOS+07XPORGW/LciT4l8Agj80FTmDFqljYzNMHFM2nE+IJrfwDKpruSGu5JQpS07GclIL/WY7ZhPeV5qXhS3RJBVtdSnqRfHOUoM2C2z9MLUCEKwyHZsebIP57bz8fNOCvOZFw41rVpSUiM2IaBBAWmsDZ4WYYA3ZC1JVvJgllSwfeVMMUBaDmYDBIBflZ3im4rNiQKjBPQB+yeAa4pMm/JFIbpr4G5aB4nUPqaV6I4hSXSvAYfKpNkhsY66FpGHBUmDqqOSVvoKnPDKHed1zsk/pQZXRTlR2uU71T4k3woE/DJMvTJaJTnCSgij+TWYGYyLZp5opvW+E301S/w+TdHGzSXqeN45A3XrjzsHe6cI5oxkmzdy3xmjKLt7ZCecL77AvXKQzhtXRQV/E+AX5wjX44o3xM0+wIPJD+LjMfewNPRyzKI7pCBMaR1EY+J2aAAH0QASonShYu3PHCQ6AI2C0Ir9yOMBQDscPATrhK/hhitmO6G/boBP88JmCP+Yk8KLXJPma3+3wbSN7jJ/HG+ZxHwoOm+xbo6homEYjHGf9LMdpP4j9sE8ow30WeSELs4iGnn8GP2Hv0G6dxd+Ra86ZyE5rpyNQ7Nnp2sH4ETxnpmb4vVOkqd85Rc5hqhjjl+Sq1/SCRQ/Kjm0dJv+UtSzOo/0jQLTa/9Oi2JX+Lrj/onz/l/Jfk/KD8KDotl7KN/sqLYuMG8RqS/92N2bqqlh+uF+tlCaa00EUe1F+OaIUkxh7UYA9GhLfTxkOUhYE3nr9sG+c/7PU8xx3RPOb23stmPoZGc5v3fucK9r2XPcW6Cad74LT3+dfmO1ey82FHlRdPupUltVAENHbF/rVFFnYUzSeoqIs2BT1pshkJUZmTRgyANxmoomt1nZcS+LKva1hV5uRpWoyFZ2zDDTaRL+JJI0pXPwU/6IdwUjrw0nNLiaWkn2S2mtTi9OywvfOvVuX0Kz02x3fPv/CM5x/wS8bnuKSlLQbqzncYD88oTcfvgJOYECHYhYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b5f633d983591750f645b5a6feaad3cd"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=2196331983591750f645b5a6feaad3d1^sys_idNOT IN6dc87f9d83591750f645b5a6feaad351"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">2196331983591750f645b5a6feaad3d1</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>8f617fdf-a710-4384-8f1a-370c5d44e3ce</parent_ui_id>
+        <show_stages>false</show_stages>
+        <subflow display_value="Activate Break-Glass Session">dc567b5983591750f645b5a6feaad30b</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/5VS32+bMBD+Vyo/AyIhkMJbq6nTpG2Vuq0vVWUd9kGsGUONSZNG+d93DhRFXTWtj77v7r4f54cDU5IVTMZpti7T/DJJ88U6jatslZYpZBUCyCSuWMAMNEidpUX4zWsNfc8tPg3YOwK3oAePHg7OqrpGG4nBWjTueCRUqr7TsL+fmqgiNkpLwlnx8BiwDiwtd2hZcXgDuX2HXEOJmgbvsEJCBNKG/5X9OnvtdV989rov7mbd/zTluQm0Z6ytlV7lImC4c2gkkooKdI8Ba8BIcK3ds8LZgQq0U94avZ87Nsq40X4Du1690PJkGZztL9iOL/J4lSxT/oK25Y7H/H1t8xCfwn21GL61KDatEnjbOdWakd1BqT9EJlo9NOb7mJW/J1YwaHd2z6EnIdj5RLzHyXD1Y9M+z0e7UeYU3gTqVoCeX+Do45SDw97/gUH9/Dv7sfj1nb+AGhvi5Q10nTI172y7VScukt5EtaZHVOn2mTT2qjYRCJ9GRPeC6Ibqn07le7DKR/ON1tCwZ/xlFIXwxf81keUlXkoIq2WO4SqOs7BcrdfhUiQokzKLS6jY8XQZ/jR4a2NUUyh8TJ8aemFV565IwhYn/8fHP0juSV2JAwAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:01:14</sys_created_on>
+        <sys_id>6dc87f9d83591750f645b5a6feaad351</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:19</sys_updated_on>
+        <ui_id>4edab4d5-7bb9-46e2-868b-23a698c210cf</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=2196331983591750f645b5a6feaad3d1^sys_idNOT IN03597b9983591750f645b5a6feaad36e,6b88f71983591750f645b5a6feaad3da"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6edab3d183991750f645b5a6feaad3fc</block>
+        <comment/>
+        <connected_to>8f617fdf-a710-4384-8f1a-370c5d44e3ce</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">2196331983591750f645b5a6feaad3d1</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:03:48</sys_created_on>
+        <sys_id>03597b9983591750f645b5a6feaad36e</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:19</sys_updated_on>
+        <ui_id>4ad97c55-0ffd-4443-9e08-7debe3717ba2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">26dab3d183991750f645b5a6feaad3f8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">2196331983591750f645b5a6feaad3d1</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:00:17</sys_created_on>
+        <sys_id>6b88f71983591750f645b5a6feaad3da</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:19</sys_updated_on>
+        <ui_id>8f617fdf-a710-4384-8f1a-370c5d44e3ce</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYBnW6AedmzfjBYBArQN0AS5tIGwIimbKEWyImXHNfzvXerhGK2NpkWOvYmz3N2Z5Q60J6bxtvHuwSydkytNFl+eRkTqgOH3nkhOFqSkUMZzFrM0maYJpcksi4tpWsQJT0FASkZEQyXwJjOaSy+NzltgRDagmhC4La+W1tZmIziiXDqrYPd4NsjWUvFa9Fws1FjJi5os9r+E/M6KXEEhFNa497XUK0x/LeMh8d1A+epDi1zWEvoh7oZOpuaBVkxHRDx7oTnSX5SgnBiRCjQHb+rdEakF8DutXoC11B7LYaG1ULb7quDZyR/YJZlMQkopUC0TXfB4zPv5dTBbG8nEnQ1UO8RDofocZlRT6U+dojB5UUKj/DB5RBqH9YQN9AOfnlx5vzbbz0PDG6lbqX1QGQbqeAKPAykaL1x4IqFEhYXyCqzFMeXhWWWbjFyqaKXwEJXKbLFp2LgIWCAe4bQgukH8fQs/Qi2Dio9YBpM7mgU4yfJ2O7Gcr1HCoR1L/r0JhDqBvZS8mwZecKyW1i+xz0b0rA+jfrXnMCknMZ2cX5RsemYdTrZ6v48LNmMzysfzGYvHGeXJeH59nYyTOBM8K7IpxLMI2uUGlTsPXhwOXxtKUw4X/fBWZd/CSa8Y0G9OOj+0C/ZJ/mCf8Mx/7R5K6X/7nNpHuryzQa+tbf7P7nkKFug6uG6DuGDSIZGHgN0O/48Q2OEqSHYKbU39LUh4wQ4/Ae/N+uyJBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=2196331983591750f645b5a6feaad3d1"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=2196331983591750f645b5a6feaad3d1"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_2196331983591750f645b5a6feaad3d1"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2196331983591750f645b5a6feaad3d1</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 03:51:48</sys_created_on>
+        <sys_id>0f96f39983591750f645b5a6feaad3ed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Zero-Trust Break-Glass Access Vault" source="x_1904325_zero_t_0">7a979b1983551750f645b5a6feaad382</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 03:51:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2196331983591750f645b5a6feaad3d1</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 03:51:48</sys_created_on>
+        <sys_id>1b96379983591750f645b5a6feaad31f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Zero-Trust Break-Glass Access Vault" source="x_1904325_zero_t_0">7a979b1983551750f645b5a6feaad382</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 03:51:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2196331983591750f645b5a6feaad3d1</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 03:51:48</sys_created_on>
+        <sys_id>5b96379983591750f645b5a6feaad312</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Zero-Trust Break-Glass Access Vault" source="x_1904325_zero_t_0">7a979b1983551750f645b5a6feaad382</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 03:51:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_2196331983591750f645b5a6feaad3d1"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_2196331983591750f645b5a6feaad3d1"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>30000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>breakglass_request_approval_flow</internal_name>
+        <label_cache>[{"name":"trigger.current","label":"Trigger - Record Created or Updated➛Break-Glass Request Record","reference":"x_1904325_zero_t_0_break_glass_request","reference_display":"Break-Glass Request","type":"reference","base_type":"reference","usedInstances":{"1bc8c80d-98c1-40d2-9772-214ed4b46a18":["record"],"4edab4d5-7bb9-46e2-868b-23a698c210cf":["break_glass_request"],"e47969a8-5f3a-4349-9ca7-ddf0928a00a6":["record"]},"attributes":{}},{"name":"{{static.fa6dd223ff02110053ccffffffffff06}}","label":"Approver User","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"1bc8c80d-98c1-40d2-9772-214ed4b46a18":["approval_conditions"]}},{"name":"1bc8c80d-98c1-40d2-9772-214ed4b46a18.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"8f617fdf-a710-4384-8f1a-370c5d44e3ce":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.6816f79cc0a8016401c5a33be04be441}}","label":"System Administrator","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"1bc8c80d-98c1-40d2-9772-214ed4b46a18":["approval_conditions"]}}]</label_cache>
+        <master>true</master>
+        <name>Break-Glass Request Approval Flow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Break-Glass Request Approval Flow">2196331983591750f645b5a6feaad3d1</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7adaf3d183991750f645b5a6feaad386</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:20</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=7adaf3d183991750f645b5a6feaad386"/>
+    <sys_variable_value action="delete_multiple" query="document_key=7adaf3d183991750f645b5a6feaad386"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=7adaf3d183991750f645b5a6feaad386"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=7adaf3d183991750f645b5a6feaad386^sys_idNOT INfadaf3d183991750f645b5a6feaad387"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>7adaf3d183991750f645b5a6feaad386</id>
+        <name>Break-Glass Request Approval Flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:20</sys_created_on>
+        <sys_id>fadaf3d183991750f645b5a6feaad387</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:20</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=fadaf3d183991750f645b5a6feaad387"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=7adaf3d183991750f645b5a6feaad386^sys_idNOT IN72daf3d183991750f645b5a6feaad389,f6daf3d183991750f645b5a6feaad3dc,fadaf3d183991750f645b5a6feaad3cf"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Break-Glass Request Approval Flow">7adaf3d183991750f645b5a6feaad386</model>
+        <model_id>7adaf3d183991750f645b5a6feaad386</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_7adaf3d183991750f645b5a6feaad386</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:20</sys_created_on>
+        <sys_id>72daf3d183991750f645b5a6feaad389</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=72daf3d183991750f645b5a6feaad389"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Break-Glass Request Approval Flow">7adaf3d183991750f645b5a6feaad386</model>
+        <model_id>7adaf3d183991750f645b5a6feaad386</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_7adaf3d183991750f645b5a6feaad386</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:20</sys_created_on>
+        <sys_id>f6daf3d183991750f645b5a6feaad3dc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f6daf3d183991750f645b5a6feaad3dc"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Break-Glass Request Approval Flow">7adaf3d183991750f645b5a6feaad386</model>
+        <model_id>7adaf3d183991750f645b5a6feaad386</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_7adaf3d183991750f645b5a6feaad386</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:20</sys_created_on>
+        <sys_id>fadaf3d183991750f645b5a6feaad3cf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=fadaf3d183991750f645b5a6feaad3cf"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=7adaf3d183991750f645b5a6feaad386"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7adaf3d183991750f645b5a6feaad386"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=7adaf3d183991750f645b5a6feaad386^sys_idNOT IN3ada37d183991750f645b5a6feaad311"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">7adaf3d183991750f645b5a6feaad386</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:21</sys_created_on>
+        <sys_id>3ada37d183991750f645b5a6feaad311</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:21</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=7adaf3d183991750f645b5a6feaad386^sys_idNOT IN3eda37d183991750f645b5a6feaad30d,b2da37d183991750f645b5a6feaad30f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">7adaf3d183991750f645b5a6feaad386</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:21</sys_created_on>
+        <sys_id>3eda37d183991750f645b5a6feaad30d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:21</sys_updated_on>
+        <ui_id>1bc8c80d-98c1-40d2-9772-214ed4b46a18</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXXPaOBT9Kxk9AyvjjxjesmWy053ddiZJ+xIyHlmWQbvCdiU5DWX4772yZEyhpWQXHjLpC4Ou7pXPPZwjWdyvEM/QGF3G+ZCNRkOcehj7GMchxbHPUv8yuvQJxaiHCrJgkCkZLWUG40ciahNYrbTksxmTA1pLyQq9XsNsxlUlyPKjS4IInXORwTwa3z/0UEUkrKeZROPVztSxgARJmYDUmxbRLkK9rMw4K2m9AFwJb4N/ucqJm7l4O4EZKDJwcA+xJ82KjAGOnAjFemhBiozoUi7RWMsaApKR7H0hlpuMOS+07XPORGW/LciT4l8Agj80FTmDFqljYzNMHFM2nE+IJrfwDKpruSGu5JQpS07GclIL/WY7ZhPeV5qXhS3RJBVtdSnqRfHOUoM2C2z9MLUCEKwyHZsebIP57bz8fNOCvOZFw41rVpSUiM2IaBBAWmsDZ4WYYA3ZC1JVvJgllSwfeVMMUBaDmYDBIBflZ3im4rNiQKjBPQB+yeAa4pMm/JFIbpr4G5aB4nUPqaV6I4hSXSvAYfKpNkhsY66FpGHBUmDqqOSVvoKnPDKHed1zsk/pQZXRTlR2uU71T4k3woE/DJMvTJaJTnCSgij+TWYGYyLZp5opvW+E301S/w+TdHGzSXqeN45A3XrjzsHe6cI5oxkmzdy3xmjKLt7ZCecL77AvXKQzhtXRQV/E+AX5wjX44o3xM0+wIPJD+LjMfewNPRyzKI7pCBMaR1EY+J2aAAH0QASonShYu3PHCQ6AI2C0Ir9yOMBQDscPATrhK/hhitmO6G/boBP88JmCP+Yk8KLXJPma3+3wbSN7jJ/HG+ZxHwoOm+xbo6homEYjHGf9LMdpP4j9sE8ow30WeSELs4iGnn8GP2Hv0G6dxd+Ra86ZyE5rpyNQ7Nnp2sH4ETxnpmb4vVOkqd85Rc5hqhjjl+Sq1/SCRQ/Kjm0dJv+UtSzOo/0jQLTa/9Oi2JX+Lrj/onz/l/Jfk/KD8KDotl7KN/sqLYuMG8RqS/92N2bqqlh+uF+tlCaa00EUe1F+OaIUkxh7UYA9GhLfTxkOUhYE3nr9sG+c/7PU8xx3RPOb23stmPoZGc5v3fucK9r2XPcW6Cad74LT3+dfmO1ey82FHlRdPupUltVAENHbF/rVFFnYUzSeoqIs2BT1pshkJUZmTRgyANxmoomt1nZcS+LKva1hV5uRpWoyFZ2zDDTaRL+JJI0pXPwU/6IdwUjrw0nNLiaWkn2S2mtTi9OywvfOvVuX0Kz02x3fPv/CM5x/wS8bnuKSlLQbqzncYD88oTcfvgJOYECHYhYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3eda37d183991750f645b5a6feaad30d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">7adaf3d183991750f645b5a6feaad386</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>4ad97c55-0ffd-4443-9e08-7debe3717ba2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:21</sys_created_on>
+        <sys_id>b2da37d183991750f645b5a6feaad30f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:21</sys_updated_on>
+        <ui_id>e47969a8-5f3a-4349-9ca7-ddf0928a00a6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy27iMBT9FeQ1gxICqLCbKWI0UqeV6KibtrKc+AJWnUf9oFDEv8914gQEqEMXXaDJivuyzzm5hzxuiOBkRHrAg3AYDpIojKJuEHSvemE8iOKwyyMGEJI2yVgK2KkgyRXHeMmkdYnNxigxn4PqJFYpyMx2i1UudCHZ+sE3YSZZCMmxTkaPz21SMIXnGVBktDkonQtIshgktk5rRIcIzbpwMc8TmyIuKurkjZ8c+0rr1xgrOOTghEGbwMpAxgGBzJjU0CYpyzgzuVqTkVEWEwoYv8vkuulYiMxURBcgi+pXylZavCOGXuAmZoAcEy9HE1IvVZWejZlh93hHYqxqlMtFArpSh8OMWWmu93NVw11hRJ5VI4bFsp7OpU2z20ob0hyw92asRhBQOMaOQ0Vwdr/I36Y1yInISnE8WZknTDYRM7gBsTUOzoaAhFLtlBWFyOa0UPlSlMMIJe3MJQadmczf8E4t5lmHJQ53B/VlnQnmx2X6gSnhSPzGY3B42yZ6ra8l03pHBTWkr9YhqYh5CrRUoZSAljvhhhMlCvMdr1qCB75t++WP+x/tWjLcrdbemTsDrGg4DHpRt0/fQeXU0IDGuB4vdO7QUgWvFrQ59sQP1/Ttp2tqTZumz9nkDOi1Tf6UK3GainfKUe5mf7Z1WxW8T/pf4JOrS/KJJ3TxRvmXPYLuh3/FeztVOkLvWUMbZqx+skEQ4eIu8xfgxz443fQ5H5yBsfbBRIDk+gTo2gSQIjoDtCJxYARfbD34YvPR+AI3hIOgfC7IE//Nt+P5L/1QJoo6CQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b2da37d183991750f645b5a6feaad30f"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=7adaf3d183991750f645b5a6feaad386^sys_idNOT IN4bda37d183991750f645b5a6feaad312"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">7adaf3d183991750f645b5a6feaad386</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>8f617fdf-a710-4384-8f1a-370c5d44e3ce</parent_ui_id>
+        <show_stages>false</show_stages>
+        <subflow display_value="Activate Break-Glass Session">dc567b5983591750f645b5a6feaad30b</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/5WSwW7bMAxAf6XQ2TGcOHaa3LYWGQZsK9BuvRSFQEu0I0yWXVlKkwb591Gx6wVdMWxHkZT4+KiHA1OSrZhMsnxRZMvLNFtOF1lS5vOsyCAvEUCmSckiZqBGqiwswk9eaeg6bvHJY+couQXtQ/ZwcFZVFdpYeGvRuOORslJ1rYb9/VBEEbFRWlKerR4eI9aCpccdWrY6vEn9K52GAjWVfgx4F58C3sXtiPdXdrdvQ9JiidRW4BD6Mrx4exZvrAyQ04jhzqGRSHQl6A4jVoOR4Bq7ZytnPQWol7wxej9WbJRx/fQ17Dr1Qk3TWXTWd8V2fLpM5uks4y9oG+54wt9nHi/xwe3r6JO3o5fX4OCOkITzdrTfKIFdb1hiCV67q/NYX3DTOtWY/oqDQv8XoWi0r823Xjwb25z9Ad8RPbZBYxAzWCrvNs3z6HytzMn4kNSNAH1WimDFZq1Qh19ifF1QbcTA0ScsvAvTHJhX3/9ccB98b8WosSYeXkPbKlPx1jZbdWKgkeq40nSIS908E3unKhODCJZiWj7Ea4pfn8L3YFVQ9pWeOUF59cMokvM5oIp8WeClhEk5W+JkniT5pJgvFpOZSFGmRZ4UULJjxLp9dxW8/tZIQ/AnHyT0Ugd9vN9TuCKsat0HgtriYOr4+AvceyJM5wMAAA==</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:21</sys_created_on>
+        <sys_id>4bda37d183991750f645b5a6feaad312</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:21</sys_updated_on>
+        <ui_id>4edab4d5-7bb9-46e2-868b-23a698c210cf</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=7adaf3d183991750f645b5a6feaad386^sys_idNOT IN3adaf3d183991750f645b5a6feaad3ff,72daf3d183991750f645b5a6feaad3fd"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6edab3d183991750f645b5a6feaad3fc</block>
+        <comment/>
+        <connected_to>8f617fdf-a710-4384-8f1a-370c5d44e3ce</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">7adaf3d183991750f645b5a6feaad386</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:21</sys_created_on>
+        <sys_id>3adaf3d183991750f645b5a6feaad3ff</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:21</sys_updated_on>
+        <ui_id>4ad97c55-0ffd-4443-9e08-7debe3717ba2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">26dab3d183991750f645b5a6feaad3f8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Break-Glass Request Approval Flow">7adaf3d183991750f645b5a6feaad386</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:21</sys_created_on>
+        <sys_id>72daf3d183991750f645b5a6feaad3fd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:21</sys_updated_on>
+        <ui_id>8f617fdf-a710-4384-8f1a-370c5d44e3ce</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K5WfQ5QvKPCGqCpV6lZprfqyVdGN7YA1J/ZiB8oi/vuu8wFoo1rR+rg3fK7v9Tkn94iGqNrq2pontTBGrEoy//riEVE6DH83RDAyJ3kAeTijIY2jSRwFQTRNwmwSZ2HEYuAQE4+UUHC8SVXJhBWqTFvAIxuQtSvc5VcLrSu14QxRJoyWsHs+W6RrIVnFey4aKpxkeUXmzW+l93KTkHGJV5cDuav7Fnmbtd1phxtbiXLVn+/7KY8DqCrmWIWBR/ir5SVD9vMcpOEeKaBkYFW1OyAVB/ZQyiOwFqXFcThozaXufhXwasRPfDoaj11LzlEs5V3xcEx7+zo4vwELSKqmtq76q3StBOWms4nxHGppl6dYd+FBO9Fdi4VMDt1K1kX5ufOGHAYMXwuR2iAJrp1mJ6JXlD+u1fbLwPJWlK0/fVEqCvJwAosuZrV1fBrCJS9wUFqA1uht6lZBtM3IpfBXEg9+LtUWH3Vb6gN1xH20GPxbxG9a+Bkq4VR8wjHY3NHMwAiathuN49AmTvYeMTuzlGDMUSS6m/6oHcVOci8u7fxxLbQS2i7w5Q3vdey9PiAzGOfjMBifX8JkcmbVTrLRNGFGp3QasNFsSsNRErBoNLu+jkZRmHCWZMkEwqkPbURApsaC5fv9tzoIYgZvpuqjxl6Wx3dY8Ucez9tzSQijv4TQffeLMxgEwf8Q/nMIhUm76PTa2sc/MIMvLkjdmwevqTBI7clhd8N/mSvscM0EPYW2qvruRB2x/S+c/UHCFQcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=7adaf3d183991750f645b5a6feaad386"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=7adaf3d183991750f645b5a6feaad386"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_7adaf3d183991750f645b5a6feaad386"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7adaf3d183991750f645b5a6feaad386</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:20</sys_created_on>
+        <sys_id>3edaf3d183991750f645b5a6feaad3d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Zero-Trust Break-Glass Access Vault" source="x_1904325_zero_t_0">7a979b1983551750f645b5a6feaad382</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7adaf3d183991750f645b5a6feaad386</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:20</sys_created_on>
+        <sys_id>b2daf3d183991750f645b5a6feaad3b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Zero-Trust Break-Glass Access Vault" source="x_1904325_zero_t_0">7a979b1983551750f645b5a6feaad382</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7adaf3d183991750f645b5a6feaad386</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:20</sys_created_on>
+        <sys_id>b2daf3d183991750f645b5a6feaad3e4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Zero-Trust Break-Glass Access Vault" source="x_1904325_zero_t_0">7a979b1983551750f645b5a6feaad382</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_7adaf3d183991750f645b5a6feaad386"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_7adaf3d183991750f645b5a6feaad386"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>2196331983591750f645b5a6feaad3d1</sys_id>
+        <latest_snapshot>7adaf3d183991750f645b5a6feaad386</latest_snapshot>
+        <compiler_build>glide-brazil-08-25-2026__patch2-10-22-2026_11-03-2026_2245.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=2196331983591750f645b5a6feaad3d1^sys_idNOT INd3da37d183991750f645b5a6feaad331"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"d3da37d183991750f645b5a6feaad331","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>2196331983591750f645b5a6feaad3d1</plan_id>
+        <snapshot>12bb335583991750f645b5a6feaad37d</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 04:10:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d3da37d183991750f645b5a6feaad331</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 04:10:22</sys_updated_on>
+        <trigger display_value="">1bda37d183991750f645b5a6feaad32e</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=2196331983591750f645b5a6feaad3d1"/>
+</record_update>
