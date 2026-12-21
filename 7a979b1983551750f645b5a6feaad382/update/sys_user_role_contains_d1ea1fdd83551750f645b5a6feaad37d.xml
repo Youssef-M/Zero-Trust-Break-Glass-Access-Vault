@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_1904325_zero_t_0.approver" name="x_1904325_zero_t_0.approver">72979b1983551750f645b5a6feaad394</contains>
+        <role display_value="x_1904325_zero_t_0.admin" name="x_1904325_zero_t_0.admin">32979b1983551750f645b5a6feaad3a0</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 01:50:42</sys_created_on>
+        <sys_id>d1ea1fdd83551750f645b5a6feaad37d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1904325_zero_t_0.approver.x_1904325_zero_t_0.admin</sys_name>
+        <sys_package display_value="Zero-Trust Break-Glass Access Vault" source="x_1904325_zero_t_0">7a979b1983551750f645b5a6feaad382</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name>sys_user_role_contains_d1ea1fdd83551750f645b5a6feaad37d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 01:50:42</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

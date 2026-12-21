@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="1a0dd31583951750f645b5a6feaad391" label="Break-Glass Request" max_length="40" name="x_1904325_zero_t_0_break_glass_request" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Requested for" mandatory="true" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element choice="1" default="draft" label="Status" mandatory="true" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" sequence="300" value="active"/>
+                <element inactive_on_update="false" label="Pending Approval" sequence="200" value="pending_approval"/>
+                <element inactive_on_update="false" label="Revoked" sequence="500" value="revoked"/>
+                <element inactive_on_update="false" label="Expired" sequence="400" value="expired"/>
+                <element inactive_on_update="false" label="Draft" sequence="100" value="draft"/>
+            </choice>
+        </element>
+        <element label="Expiration Time" mandatory="true" max_length="40" name="expiration_time" type="glide_date_time"/>
+        <index name="index">
+            <element name="requested_for"/>
+        </index>
+    </element>
+</database>

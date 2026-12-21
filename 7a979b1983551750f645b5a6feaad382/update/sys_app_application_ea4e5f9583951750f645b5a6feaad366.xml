@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category>
+        <description/>
+        <device_type>browser</device_type>
+        <hint/>
+        <name>ZeroTrust Break-Glass Access Vault</name>
+        <order>100</order>
+        <roles>x_1904325_zero_t_0.user</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-21 02:05:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ea4e5f9583951750f645b5a6feaad366</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ZeroTrust Break-Glass Access Vault</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Zero-Trust Break-Glass Access Vault" source="x_1904325_zero_t_0">7a979b1983551750f645b5a6feaad382</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Zero-Trust Break-Glass Access Vault">7a979b1983551750f645b5a6feaad382</sys_scope>
+        <sys_update_name>sys_app_application_ea4e5f9583951750f645b5a6feaad366</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-21 02:05:32</sys_updated_on>
+        <title>ZeroTrust Break-Glass Access Vault</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>
