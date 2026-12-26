@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="1a0dd31583951750f645b5a6feaad391" label="Break-Glass Request" max_length="40" name="x_1904325_zero_t_0_break_glass_request" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Justification" max_length="40" name="justification" type="string"/>
         <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
         <element label="Requested for" mandatory="true" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
         <element choice="1" default="draft" label="Status" mandatory="true" max_length="40" name="status" type="choice">
